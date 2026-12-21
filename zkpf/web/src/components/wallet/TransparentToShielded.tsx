@@ -735,8 +735,16 @@ export function TransparentToShielded() {
             <h4>Broadcast Options</h4>
             <ul>
               <li>
-                <a href="https://zcashblockexplorer.com/broadcast" target="_blank" rel="noopener noreferrer">
-                  Zcash Block Explorer
+                <a
+                  href={
+                    state.network === Network.Testnet
+                      ? 'https://testnet.zecblock.com/tools/broadcast'
+                      : 'https://zecblock.com/tools/broadcast'
+                  }
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  ZecBlock broadcast tool
                 </a>
               </li>
               <li>
